@@ -1,0 +1,1 @@
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="http://4.bp.blogspot.com/-KDEl04IijX0/VedzVBDiUtI/AAAAAAAApek/mpYHFN99wYA/s1600/latina-tv.jpg" group-title="PERU",Latina TV https://cialivesec-hls.secure.footprint.net/hls-live/ciaremux-live/_definst_/live.m3u8?hash=0554b2ddc21c9dbebf4ef
